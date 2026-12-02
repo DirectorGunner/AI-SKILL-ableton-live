@@ -16,4 +16,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-push-two-mix
 - Open when you need guidance on Push 2 Session Clips And Scenes in Ableton Live. [Push 2 Session Clips And Scenes](push-two-session-clips-and-scenes.md).
 - Open when you need guidance on Push 2 Session Overview Navigation in Ableton Live. [Push 2 Session Overview Navigation](push-two-session-overview-navigation.md).
 - Open when you need guidance on Push 2 Setup Menu in Ableton Live. [Push 2 Setup Menu](push-two-setup-menu.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

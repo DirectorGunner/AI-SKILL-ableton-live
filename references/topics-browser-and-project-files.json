@@ -25,11 +25,6 @@
       "topic": "Project Files Repair And Collection",
       "file": "references/topics-project-files-repair-and-collection.json",
       "summary": "Open when repairing missing file references, collecting project assets, removing unused files, or packing a Live Project.",
-      "keywords": ["Project Files Repair And Collection", "Ableton Live"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["Project Files Repair And Collection", "Ableton Live"]}
   ]
 }

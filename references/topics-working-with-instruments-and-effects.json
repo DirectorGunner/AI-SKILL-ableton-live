@@ -35,11 +35,6 @@
       "topic": "Preset Saving And Defaults",
       "file": "references/preset-saving-and-defaults.md",
       "summary": "Open when you need guidance on Preset Saving And Defaults in Ableton Live.",
-      "keywords": ["Preset Saving And Defaults", "Ableton Live"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["Preset Saving And Defaults", "Ableton Live"]}
   ]
 }

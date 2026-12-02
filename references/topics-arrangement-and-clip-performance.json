@@ -20,11 +20,6 @@
       "topic": "Launching Clips",
       "file": "references/topics-launching-clips.json",
       "summary": "Open when configuring Session clip launch modes, Legato, quantization, velocity, offsets, or Follow Actions.",
-      "keywords": ["launching-clips", "reference"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["launching-clips", "reference"]}
   ]
 }

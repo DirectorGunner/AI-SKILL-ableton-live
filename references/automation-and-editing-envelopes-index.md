@@ -11,4 +11,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-automation-a
 - Open when you need guidance on Automation Deletion Overrides And Editing in Ableton Live. [Automation Deletion Overrides And Editing](automation-deletion-overrides-and-editing.md).
 - Open when you need guidance on Automation Envelope Shaping in Ableton Live. [Automation Envelope Shaping](automation-envelope-shaping.md).
 - Open when you need guidance on Automation Edit Commands And Tempo in Ableton Live. [Automation Edit Commands And Tempo](automation-edit-commands-and-tempo.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

@@ -45,11 +45,6 @@
       "topic": "Audio Units And Device Delay Compensation",
       "file": "references/audio-units-and-device-delay-compensation.md",
       "summary": "Open when you need guidance on Audio Units And Device Delay Compensation in Ableton Live.",
-      "keywords": ["Audio Units And Device Delay Compensation", "Ableton Live"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["Audio Units And Device Delay Compensation", "Ableton Live"]}
   ]
 }

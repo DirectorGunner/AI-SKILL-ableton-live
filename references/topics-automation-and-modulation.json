@@ -10,11 +10,6 @@
       "topic": "Clip Envelopes",
       "file": "references/topics-clip-envelopes.json",
       "summary": "Open when using clip envelopes to modulate audio, mixer, device, or MIDI controller parameters, including independently looping envelopes.",
-      "keywords": ["clip-envelopes", "reference"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["clip-envelopes", "reference"]}
   ]
 }

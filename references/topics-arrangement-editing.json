@@ -25,11 +25,6 @@
       "topic": "Arrangement Mixer",
       "file": "references/arrangement-mixer.md",
       "summary": "Open when you need guidance on Arrangement Mixer in Ableton Live.",
-      "keywords": ["Arrangement Mixer", "Ableton Live"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["Arrangement Mixer", "Ableton Live"]}
   ]
 }

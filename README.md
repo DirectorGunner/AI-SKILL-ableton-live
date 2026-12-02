@@ -8,21 +8,191 @@ Gives Claude Code, Codex and other coding agents the Ableton Live 12 manual as 4
 
 ## Install
 
-```sh
-npx skills add LevyBytes/AI-SKILL-ableton-live -g
-```
-
-This installs the skill as `ableton-live` for each coding agent it finds on your computer; without `-g` it goes into the current project only. The command needs Node.js 22.20 or later.
+These commands make a skills folder, copy this skill into it, and link it into the folders Claude Code and Codex load skills from. Linking saves storage space: every agent and project uses the one copy in the skills folder instead of keeping a duplicate of its own, and an update to that copy reaches all of them. The example keeps the skills folder at `D:\dev\SKILLS` on Windows and `~/dev/SKILLS` on Linux, and names it with an environment variable, `DEVSKILLS`; any folder works. Copying the repository needs [Git](https://git-scm.com/downloads).
 
 <details>
-<summary>Install without Node.js</summary>
+<summary>Windows directions - expand for commands</summary>
 
-Clone the repository into your agent's skills folder:
+These commands run in PowerShell.
 
-| Agent | Command |
-| --- | --- |
-| Claude Code | `git clone https://github.com/LevyBytes/AI-SKILL-ableton-live ~/.claude/skills/ableton-live` |
-| Codex | `git clone https://github.com/LevyBytes/AI-SKILL-ableton-live ~/.agents/skills/ableton-live` |
+[`install_skill.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/install_skill.py), from the skill-drafting skill, does every step in this section in one run. It needs Python 3.12 or newer and Git. It prints each step as it goes; without `--apply` it prints the plan and changes nothing.
+
+This downloads `install_skill.py` into the current folder:
+
+```powershell
+Invoke-WebRequest -UseBasicParsing -Uri "https://raw.githubusercontent.com/LevyBytes/AI-skill-drafting/HEAD/scripts/install_skill.py" -OutFile install_skill.py
+```
+
+This installs the skill: it saves `DEVSKILLS` as `D:\dev\SKILLS` for your Windows account when it is not saved yet, makes the folders, copies the repository into `SKILLS\ableton-live` and links it into `~/.claude/skills` and `~/.agents/skills`. Open a new terminal afterwards so it has `DEVSKILLS`:
+
+```powershell
+python install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-ableton-live --skills-root "D:\dev\SKILLS" --apply
+```
+
+To run each step yourself instead:
+
+This saves `DEVSKILLS` for your Windows account, so every terminal opened from now on has it:
+
+```powershell
+setx DEVSKILLS "D:\dev\SKILLS"
+```
+
+This sets `DEVSKILLS` in the current terminal too, since `setx` reaches only terminals opened afterwards:
+
+```powershell
+$env:DEVSKILLS = "D:\dev\SKILLS"
+```
+
+This makes the `dev` folder on drive D:, and changes nothing if it already exists:
+
+```powershell
+New-Item -ItemType Directory -Force -Path "D:\dev"
+```
+
+This makes the `SKILLS` folder inside `dev`, at the path `DEVSKILLS` holds:
+
+```powershell
+New-Item -ItemType Directory -Force -Path $env:DEVSKILLS
+```
+
+This copies the skill's repository into a folder of the skill's own name, `ableton-live`, without the repository's `AI-SKILL-` prefix:
+
+```powershell
+git clone https://github.com/LevyBytes/AI-SKILL-ableton-live "$env:DEVSKILLS\ableton-live"
+```
+
+Linking takes four commands, which make the agents' skills folders and link the skill into them. [`link_skills.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/link_skills.py), from the skill-drafting skill, does all four in one run, and these two commands use it instead.
+
+This copies the skill-drafting skill, which holds the script, into `SKILLS` the same way:
+
+```powershell
+git clone https://github.com/LevyBytes/AI-skill-drafting "$env:DEVSKILLS\skill-drafting"
+```
+
+This links the skill into `~/.claude/skills` and `~/.agents/skills`, making either folder when it is missing. The script reads the skills folder from `DEVSKILLS`, needs Python 3.12 or newer, and links every skill in `SKILLS` when `--skill` is left out:
+
+```powershell
+python "$env:DEVSKILLS\skill-drafting\scripts\link_skills.py" --skill ableton-live --apply
+```
+
+Without the script, these four commands do the same by hand:
+
+This makes Claude Code's personal skills folder, `~/.claude/skills`, and changes nothing if it already exists:
+
+```powershell
+New-Item -ItemType Directory -Force -Path "$HOME\.claude\skills"
+```
+
+This links the skill into it as a directory junction, a Windows folder link that needs no administrator rights, so Claude Code loads the copy in `SKILLS`:
+
+```powershell
+New-Item -ItemType Junction -Path "$HOME\.claude\skills\ableton-live" -Target "$env:DEVSKILLS\ableton-live"
+```
+
+This makes Codex's personal skills folder, `~/.agents/skills`, and changes nothing if it already exists:
+
+```powershell
+New-Item -ItemType Directory -Force -Path "$HOME\.agents\skills"
+```
+
+This links the skill into it the same way, so Codex loads the same copy:
+
+```powershell
+New-Item -ItemType Junction -Path "$HOME\.agents\skills\ableton-live" -Target "$env:DEVSKILLS\ableton-live"
+```
+
+</details>
+
+<details>
+<summary>Linux directions - expand for commands</summary>
+
+These commands run in bash.
+
+[`install_skill.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/install_skill.py), from the skill-drafting skill, does every step in this section in one run. It needs Python 3.12 or newer and Git. It prints each step as it goes; without `--apply` it prints the plan and changes nothing.
+
+This downloads `install_skill.py` into the current folder:
+
+```sh
+curl -fsSLO https://raw.githubusercontent.com/LevyBytes/AI-skill-drafting/HEAD/scripts/install_skill.py
+```
+
+This installs the skill: it saves `DEVSKILLS` as `~/dev/SKILLS` in your shell's startup file when it is not saved yet, makes the folders, copies the repository into `SKILLS/ableton-live` and links it into `~/.claude/skills` and `~/.agents/skills`. Open a new terminal afterwards so it has `DEVSKILLS`:
+
+```sh
+python3 install_skill.py --repository https://github.com/LevyBytes/AI-SKILL-ableton-live --skills-root ~/dev/SKILLS --apply
+```
+
+To run each step yourself instead:
+
+This saves `DEVSKILLS` in `~/.bashrc`, so every terminal opened from now on has it:
+
+```sh
+echo 'export DEVSKILLS="$HOME/dev/SKILLS"' >> ~/.bashrc
+```
+
+This sets `DEVSKILLS` in the current terminal too, since bash reads `~/.bashrc` only when a terminal starts:
+
+```sh
+export DEVSKILLS="$HOME/dev/SKILLS"
+```
+
+This makes the `dev` folder in your home folder, and changes nothing if it already exists:
+
+```sh
+mkdir -p ~/dev
+```
+
+This makes the `SKILLS` folder inside `dev`, at the path `DEVSKILLS` holds:
+
+```sh
+mkdir -p "$DEVSKILLS"
+```
+
+This copies the skill's repository into a folder of the skill's own name, `ableton-live`, without the repository's `AI-SKILL-` prefix:
+
+```sh
+git clone https://github.com/LevyBytes/AI-SKILL-ableton-live "$DEVSKILLS/ableton-live"
+```
+
+Linking takes four commands, which make the agents' skills folders and link the skill into them. [`link_skills.py`](https://github.com/LevyBytes/AI-skill-drafting/blob/HEAD/scripts/link_skills.py), from the skill-drafting skill, does all four in one run, and these two commands use it instead.
+
+This copies the skill-drafting skill, which holds the script, into `SKILLS` the same way:
+
+```sh
+git clone https://github.com/LevyBytes/AI-skill-drafting "$DEVSKILLS/skill-drafting"
+```
+
+This links the skill into `~/.claude/skills` and `~/.agents/skills`, making either folder when it is missing. The script reads the skills folder from `DEVSKILLS`, needs Python 3.12 or newer, and links every skill in `SKILLS` when `--skill` is left out:
+
+```sh
+python3 "$DEVSKILLS/skill-drafting/scripts/link_skills.py" --skill ableton-live --apply
+```
+
+Without the script, these four commands do the same by hand:
+
+This makes Claude Code's personal skills folder, `~/.claude/skills`, and changes nothing if it already exists:
+
+```sh
+mkdir -p ~/.claude/skills
+```
+
+This links the skill into it as a symbolic link, so Claude Code loads the copy in `SKILLS`:
+
+```sh
+ln -s "$DEVSKILLS/ableton-live" ~/.claude/skills/ableton-live
+```
+
+This makes Codex's personal skills folder, `~/.agents/skills`, and changes nothing if it already exists:
+
+```sh
+mkdir -p ~/.agents/skills
+```
+
+This links the skill into it the same way, so Codex loads the same copy:
+
+```sh
+ln -s "$DEVSKILLS/ableton-live" ~/.agents/skills/ableton-live
+```
 
 </details>
 

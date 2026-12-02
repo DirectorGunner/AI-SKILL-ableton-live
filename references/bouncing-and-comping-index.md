@@ -9,4 +9,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-bouncing-and
 - Open when you need guidance on Track And Group Audio Bouncing in Ableton Live. [Track And Group Audio Bouncing](track-and-group-audio-bouncing.md).
 - Open when you need guidance on Comping Overview in Ableton Live. [Comping Overview](comping-overview.md).
 - Open when you need guidance on Comping Take Lanes And Selection in Ableton Live. [Comping Take Lanes And Selection](comping-take-lanes-and-selection.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

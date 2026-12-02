@@ -14,4 +14,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-push-two-seq
 - Open when you need guidance on Push 2 Sample Slicing in Ableton Live. [Push 2 Sample Slicing](push-two-sample-slicing.md).
 - Open when you need guidance on Push 2 Note Navigation And Device Controls in Ableton Live. [Push 2 Note Navigation And Device Controls](push-two-note-navigation-and-device-controls.md).
 - Open when you need guidance on Push 2 Device Add Delete And Reorder in Ableton Live. [Push 2 Device Add Delete And Reorder](push-two-device-add-delete-and-reorder.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

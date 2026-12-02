@@ -17,4 +17,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-instrument-d
 - Open when you need guidance on Drum Rack Pad View in Ableton Live. [Drum Rack Pad View](drum-rack-pad-view.md).
 - Open when you need guidance on Rack Macro Controls Overview in Ableton Live. [Rack Macro Controls Overview](rack-macro-controls-overview.md).
 - Open when you need guidance on Rack Macro Mapping Variations And Mixing in Ableton Live. [Rack Macro Mapping Variations And Mixing](rack-macro-mapping-variations-and-mixing.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

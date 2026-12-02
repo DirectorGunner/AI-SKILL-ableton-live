@@ -9,4 +9,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-arrangement-
 - Open when you need guidance on Arrangement Navigation And Transport in Ableton Live. [Arrangement Navigation And Transport](arrangement-navigation-and-transport.md).
 - Open when you need guidance on Arrangement Locators Meter And Loops in Ableton Live. [Arrangement Locators Meter And Loops](arrangement-locators-meter-and-loops.md).
 - Open when you need guidance on Arrangement Clips Fades And Selection in Ableton Live. [Arrangement Clips Fades And Selection](arrangement-clips-fades-and-selection.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

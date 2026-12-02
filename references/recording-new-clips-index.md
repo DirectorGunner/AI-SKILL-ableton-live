@@ -12,4 +12,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-recording-ne
 - Open when you need guidance on Metronome Sound Rhythm And Count In in Ableton Live. [Metronome Sound Rhythm And Count In](metronome-sound-rhythm-and-count-in.md).
 - Open when you need guidance on Recording Quantization Files Remote And Capture in Ableton Live. [Recording Quantization Files Remote And Capture](recording-quantization-files-remote-and-capture.md).
 - Open when you need guidance on MIDI Capture In New And Existing Sets in Ableton Live. [MIDI Capture In New And Existing Sets](midi-capture-in-new-and-existing-sets.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

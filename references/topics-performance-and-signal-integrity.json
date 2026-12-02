@@ -15,11 +15,6 @@
       "topic": "MIDI Fact Sheet",
       "file": "references/midi-fact-sheet.md",
       "summary": "Open when you need guidance on MIDI Fact Sheet in Ableton Live.",
-      "keywords": ["MIDI Fact Sheet", "Ableton Live"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["MIDI Fact Sheet", "Ableton Live"]}
   ]
 }

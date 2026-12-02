@@ -8,4 +8,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-devices-rack
 - Open when configuring VST plug-ins or macOS Audio Units, exposing plug-in parameters, using sidechains, or handling device delay compensation. [Device Presets And Plug In](device-presets-and-plug-in-index.md).
 - Open when building Instrument, Drum, or Effect Racks with parallel chains, key or velocity zones, and Macro Controls. [Instrument Drum And Effect Racks](instrument-drum-and-effect-racks-index.md).
 - Open when you need guidance on Rack Macro Mapping Variations And Mixing in Ableton Live. [Rack Macro Mapping Variations And Mixing](rack-macro-mapping-variations-and-mixing.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

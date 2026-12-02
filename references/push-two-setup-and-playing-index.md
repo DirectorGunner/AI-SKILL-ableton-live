@@ -15,4 +15,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-push-two-set
 - Open when you need guidance on Push 2 Melody And Harmony Playing in Ableton Live. [Push 2 Melody And Harmony Playing](push-two-melody-and-harmony-playing.md).
 - Open when you need guidance on Push 2 Key And Scale Layouts in Ableton Live. [Push 2 Key And Scale Layouts](push-two-key-and-scale-layouts.md).
 - Open when you need guidance on Push 2 Melody Sequencing And Loop Length in Ableton Live. [Push 2 Melody Sequencing And Loop Length](push-two-melody-sequencing-and-loop-length.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

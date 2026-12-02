@@ -8,4 +8,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-arrangement-
 - Open when changing the editing grid, inserting or deleting time, splitting or consolidating clips, or editing linked tracks. [Arrangement Editing](arrangement-editing-index.md).
 - Open when organizing Session clips and scenes, setting scene tempo, or recording a Session performance into the Arrangement. [Session View](session-view-index.md).
 - Open when configuring Session clip launch modes, Legato, quantization, velocity, offsets, or Follow Actions. [Launching Clips](launching-clips-index.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

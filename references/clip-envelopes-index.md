@@ -12,4 +12,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-clip-envelop
 - Open when you need guidance on Clip Envelope Mixer Device Modulation in Ableton Live. [Clip Envelope Mixer Device Modulation](clip-envelope-mixer-device-modulation.md).
 - Open when you need guidance on MIDI Controller And Unlinked Envelopes in Ableton Live. [MIDI Controller And Unlinked Envelopes](midi-controller-and-unlinked-envelopes.md).
 - Open when you need guidance on Unlinked Envelope Loops And Fades in Ableton Live. [Unlinked Envelope Loops And Fades](unlinked-envelope-loops-and-fades.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

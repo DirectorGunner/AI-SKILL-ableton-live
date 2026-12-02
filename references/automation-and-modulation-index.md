@@ -6,4 +6,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-automation-a
 
 - Open when recording, overriding, deleting, drawing, or editing automation in Session or Arrangement View. [Automation And Editing Envelopes](automation-and-editing-envelopes-index.md).
 - Open when using clip envelopes to modulate audio, mixer, device, or MIDI controller parameters, including independently looping envelopes. [Clip Envelopes](clip-envelopes-index.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

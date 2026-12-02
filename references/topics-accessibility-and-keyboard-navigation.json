@@ -55,11 +55,6 @@
       "topic": "Keyboard Envelope Breakpoints",
       "file": "references/keyboard-envelope-breakpoints.md",
       "summary": "Open when you need guidance on Keyboard Envelope Breakpoints in Ableton Live.",
-      "keywords": ["Keyboard Envelope Breakpoints", "Ableton Live"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["Keyboard Envelope Breakpoints", "Ableton Live"]}
   ]
 }

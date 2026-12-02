@@ -11,4 +11,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-working-with
 - Open when you need guidance on Device Preset Hot Swapping in Ableton Live. [Device Preset Hot Swapping](device-preset-hot-swapping.md).
 - Open when you need guidance on Drum And Sampler Sample Hot Swapping in Ableton Live. [Drum And Sampler Sample Hot Swapping](drum-and-sampler-sample-hot-swapping.md).
 - Open when you need guidance on Preset Saving And Defaults in Ableton Live. [Preset Saving And Defaults](preset-saving-and-defaults.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

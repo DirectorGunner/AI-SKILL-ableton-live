@@ -40,11 +40,6 @@
       "topic": "Live Midi Effect Reference",
       "file": "references/topics-live-midi-effect-reference.json",
       "summary": "Open when processing incoming MIDI with Arpeggiator, CC Control, Chord, Note Length, Pitch, Random, Scale, or Velocity.",
-      "keywords": ["live-midi-effect-reference", "reference"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["live-midi-effect-reference", "reference"]}
   ]
 }

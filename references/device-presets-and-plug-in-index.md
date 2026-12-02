@@ -13,4 +13,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-device-prese
 - Open when you need guidance on VST Plug In Overview in Ableton Live. [VST Plug In Overview](vst-plug-in-overview.md).
 - Open when you need guidance on VST Folders Presets And Banks in Ableton Live. [VST Folders Presets And Banks](vst-folders-presets-and-banks.md).
 - Open when you need guidance on Audio Units And Device Delay Compensation in Ableton Live. [Audio Units And Device Delay Compensation](audio-units-and-device-delay-compensation.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

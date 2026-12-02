@@ -50,11 +50,6 @@
       "topic": "MIDI Sync Delay Compensation",
       "file": "references/midi-sync-delay-compensation.md",
       "summary": "Open when you need guidance on MIDI Sync Delay Compensation in Ableton Live.",
-      "keywords": ["MIDI Sync Delay Compensation", "Ableton Live"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["MIDI Sync Delay Compensation", "Ableton Live"]}
   ]
 }

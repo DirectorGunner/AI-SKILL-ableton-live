@@ -9,4 +9,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-arrangement-
 - Open when you need guidance on Arrangement Time Splitting And Consolidation in Ableton Live. [Arrangement Time Splitting And Consolidation](arrangement-time-splitting-and-consolidation.md).
 - Open when you need guidance on Linked Track Editing in Ableton Live. [Linked Track Editing](linked-track-editing.md).
 - Open when you need guidance on Arrangement Mixer in Ableton Live. [Arrangement Mixer](arrangement-mixer.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

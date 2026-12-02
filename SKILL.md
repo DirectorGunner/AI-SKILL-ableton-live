@@ -30,10 +30,6 @@ Choose references for the Live 12 task; match the Push generation and documented
 
 [Reference index](references/INDEX.md) / [Topic catalog](references/topics.json)
 
-# Language Translations
-
-[Reference Language Selection](references/languages.md)
-
 # Context For Open Source
 
 Skill reference documentation is interpreted content for use in open source projects. Check against [official documentation sources](https://www.ableton.com/en/live-manual/12/) when dealing with defects or issues that may come up from interpreting this skill's references.

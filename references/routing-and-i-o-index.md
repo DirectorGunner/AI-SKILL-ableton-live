@@ -17,4 +17,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-routing-and-
 - Open when you need guidance on Rack Chain Routing Points in Ableton Live. [Rack Chain Routing Points](rack-chain-routing-points.md).
 - Open when you need guidance on Internal Routing Recipes Overview in Ableton Live. [Internal Routing Recipes Overview](internal-routing-recipes-overview.md).
 - Open when you need guidance on Post Effects And Instrument Audio Recording in Ableton Live. [Post Effects And Instrument Audio Recording](post-effects-and-instrument-audio-recording.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

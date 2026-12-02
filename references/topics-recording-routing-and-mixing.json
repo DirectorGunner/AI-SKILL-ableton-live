@@ -25,11 +25,6 @@
       "topic": "Bouncing And Comping",
       "file": "references/topics-bouncing-and-comping.json",
       "summary": "Open when bouncing tracks or selections to audio or recording, auditioning, and combining take lanes into a comp.",
-      "keywords": ["Bouncing And Comping", "Ableton Live"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["Bouncing And Comping", "Ableton Live"]}
   ]
 }

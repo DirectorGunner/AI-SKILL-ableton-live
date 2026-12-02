@@ -13,4 +13,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-push-one-seq
 - Open when you need guidance on Push 1 User Preferences in Ableton Live. [Push 1 User Preferences](push-one-user-preferences.md).
 - Open when you need guidance on Push 1 Navigation Note And Selection Controls in Ableton Live. [Push 1 Navigation Note And Selection Controls](push-one-navigation-note-and-selection-controls.md).
 - Open when you need guidance on Push 1 Display Tempo And Edit Controls in Ableton Live. [Push 1 Display Tempo And Edit Controls](push-one-display-tempo-and-edit-controls.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

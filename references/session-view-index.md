@@ -11,4 +11,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-session-view
 - Open when you need guidance on Session Track Status And Grid in Ableton Live. [Session Track Status And Grid](session-track-status-and-grid.md).
 - Open when you need guidance on Session Launch Selection And Scene Editing in Ableton Live. [Session Launch Selection And Scene Editing](session-launch-selection-and-scene-editing.md).
 - Open when you need guidance on Session Performance To Arrangement Recording in Ableton Live. [Session Performance To Arrangement Recording](session-performance-to-arrangement-recording.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).

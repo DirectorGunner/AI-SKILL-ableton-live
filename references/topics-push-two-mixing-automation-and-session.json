@@ -60,11 +60,6 @@
       "topic": "Push 2 Setup Menu",
       "file": "references/push-two-setup-menu.md",
       "summary": "Open when you need guidance on Push 2 Setup Menu in Ableton Live.",
-      "keywords": ["Push 2 Setup Menu", "Ableton Live"]},
-    {
-      "topic": "Reference Language Selection",
-      "file": "references/languages.md",
-      "summary": "Open when you need a language version of this skill's references other than English.",
-      "keywords": ["reference language", "translated references", "language selection"]}
+      "keywords": ["Push 2 Setup Menu", "Ableton Live"]}
   ]
 }

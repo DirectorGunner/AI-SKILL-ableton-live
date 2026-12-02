@@ -17,4 +17,3 @@ Open when reading structured topic metadata: [Topic catalog](topics-push-one-set
 - Open when you need guidance on Push 1 Melody Step Sequencing in Ableton Live. [Push 1 Melody Step Sequencing](push-one-melody-step-sequencing.md).
 - Open when you need guidance on Push 1 Sequencer Loop Length in Ableton Live. [Push 1 Sequencer Loop Length](push-one-sequencer-loop-length.md).
 - Open when you need guidance on Push 1 Melodic Grid And Sequencer in Ableton Live. [Push 1 Melodic Grid And Sequencer](push-one-melodic-grid-and-sequencer.md).
-- Open when you need a language version of this skill's references other than English. [Reference Language Selection](languages.md).
